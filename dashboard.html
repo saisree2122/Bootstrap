@@ -1,0 +1,119 @@
+<!-- Dashboard -->
+
+<div class="container my-5">
+
+    <h2 class="text-center mb-4">
+        Student Dashboard
+    </h2>
+
+    <!-- Statistics Cards -->
+
+    <div class="row g-4 mb-5">
+
+        <div class="col-md-3">
+            <div class="card text-center bg-primary text-white">
+                <div class="card-body">
+                    <h5>Total Students</h5>
+                    <h2>500</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-center bg-success text-white">
+                <div class="card-body">
+                    <h5>Present Students</h5>
+                    <h2>450</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-center bg-danger text-white">
+                <div class="card-body">
+                    <h5>Absent Students</h5>
+                    <h2>50</h2>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-3">
+            <div class="card text-center bg-warning">
+                <div class="card-body">
+                    <h5>Placements</h5>
+                    <h2>120</h2>
+                </div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- Search Box -->
+
+    <div class="mb-3">
+        <input type="text"
+               class="form-control"
+               placeholder="Search Student">
+    </div>
+
+    <!-- Student Table -->
+
+    <div class="table-responsive">
+
+        <table class="table table-bordered table-striped table-hover">
+
+            <thead class="table-dark">
+                <tr>
+                    <th>Roll No</th>
+                    <th>Name</th>
+                    <th>Branch</th>
+                    <th>Attendance</th>
+                    <th>Status</th>
+                </tr>
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>101</td>
+                    <td>Rahul</td>
+                    <td>CSE</td>
+                    <td>95%</td>
+                    <td>
+                        <span class="badge bg-success">
+                            Present
+                        </span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>102</td>
+                    <td>Priya</td>
+                    <td>ECE</td>
+                    <td>92%</td>
+                    <td>
+                        <span class="badge bg-success">
+                            Present
+                        </span>
+                    </td>
+                </tr>
+
+                <tr>
+                    <td>103</td>
+                    <td>Kiran</td>
+                    <td>IT</td>
+                    <td>70%</td>
+                    <td>
+                        <span class="badge bg-danger">
+                            Absent
+                        </span>
+                    </td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+    </div>
+
+</div>
